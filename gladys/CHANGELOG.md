@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.3.6
+
+- Update Gladys Assistant to v5.3.6
+
 ## 5.3.5
 
 - Update Gladys Assistant to v5.3.5
